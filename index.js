@@ -8,7 +8,7 @@ app.use(express.json());
 
 dotenv.config();
 
-//new 
+// branch new
 
 const PORT = process.env.PORT || 5001;
 
@@ -20,6 +20,5 @@ mongoose.connect(MONGODB).then(() => {
     console.log(`Server is running at localhost:${5001}`);
   });
 });
-
 
 app.use("/api/user", router);
